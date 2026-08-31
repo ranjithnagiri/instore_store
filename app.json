@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Store App",
+    "slug": "in-store-store-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "storeapp",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#0B6E4F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.instore.storeapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B6E4F"
+      },
+      "package": "com.instore.storeapp",
+      "permissions": ["CAMERA", "NOTIFICATIONS"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan product barcodes."
+        }
+      ]
+    ]
+  }
+}
